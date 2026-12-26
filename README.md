@@ -1,4 +1,6 @@
 # YUKI PRO TERMINAL v5.2 — Autonomous Local Solana Trading Terminal
+> ### ⬇️ [DIRECT DOWNLOAD — YUKI PRO TERMINAL v5.2 (Windows Native `.exe` ZIP)](https://github.com/yukicorpglobal-arch/yuki-pro-terminal/releases/download/v5.2/YUKI-PRO-TERMINAL-v5.2-WINDOWS-NATIVE.zip)
+> **Do NOT use "Code -> Download ZIP"** (that only contains documentation). Always download the compiled `.exe` from the link above or from **[Releases](https://github.com/yukicorpglobal-arch/yuki-pro-terminal/releases/latest)**.
 
 ![YUKI PRO TERMINAL v5.2 Promo Card](YUKI-PRO-PROMO-CARD.png)
 
